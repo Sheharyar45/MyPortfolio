@@ -36,7 +36,6 @@ export const archivedProjects = [
     ],
     link: 'https://www.youtube.com/watch?v=g3NLOJYOJjY',
     youtube: 'https://www.youtube.com/embed/g3NLOJYOJjY',
-    demoStatus: 'private',
   },
   {
     title: 'Telecom Customer Churn Predictor',
