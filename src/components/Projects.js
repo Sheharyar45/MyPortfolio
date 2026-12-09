@@ -30,11 +30,12 @@ export default function Projects() {
             <a className="text-link" href="https://github.com/Sheharyar45/aegis-relay" target="_blank" rel="noreferrer">View on GitHub <span aria-hidden="true">↗</span></a>
           </article>
           <article className="project">
-            <p className="eyebrow">MACHINE LEARNING · RESEARCH</p><h3>PrivateLLM</h3>
-            <p className="project-summary">Smaller models. More practical inference.</p>
-            <p>ML research in CSC490, a course by Prof. Denys Linkov, exploring LLM distillation and LoRA/QLoRA fine-tuning on enterprise data with PyTorch and Hugging Face.</p>
-            <ul><li>Benchmarking GPU inference latency and throughput with quantization, TensorRT-LLM, and ONNX.</li><li>Terraform-managed AWS ETL with S3, Lambda, and DynamoDB for reproducible training and evaluation datasets.</li></ul>
-            <p className="technology-line">PyTorch · Hugging Face · LoRA · ONNX · Terraform · AWS EC2</p><span className="project-note">Research in progress</span>
+            <p className="eyebrow">MACHINE LEARNING · RESEARCH PAPER</p><h3>Specialized LLM Distillation</h3>
+            <p className="project-summary">A small open model that matches the frontier, at a fraction of the cost.</p>
+            <p>ML research under Prof. Denys Linkov. Post-trained Qwen3.5-4B with LoRA and reasoning distillation, reaching 99.5% held-out task success and matching Qwen3.8-Max at 93% lower validation cost per resolved task.</p>
+            <ul><li>Built an agent benchmark extending τ²-bench across 39 task families with executable state verification, and evaluated 10+ post-training recipes including SFT, DPO, and expert-iteration RL.</li><li>CUDA training and multi-LoRA vLLM serving on H100s, with a policy-novelty router projected to reach 98.5% of frontier pass rate at 12× lower inference cost.</li></ul>
+            <p className="technology-line">PyTorch · TRL · vLLM · LoRA · CUDA · Modal · H100</p>
+            <a className="text-link" href="https://drive.google.com/file/d/1jX5cT9UfppRKez5EBNNHhZA-P8hNcRxE/view?usp=sharing" target="_blank" rel="noreferrer">Read the paper <span aria-hidden="true">↗</span></a>
           </article>
         </div>
         <ProjectGallery />
