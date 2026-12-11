@@ -47,7 +47,7 @@ export default function ProjectGallery() {
   return (
     <div id="more-projects" className="project-archive">
       <div className="archive-heading">
-        <div><h3>More projects</h3><p>Eight more things I’ve built. Explore the details and demos.</p></div>
+        <div><h3>More projects</h3><p>Nine more things I’ve built. Explore the details and demos.</p></div>
         <div className="gallery-controls">
           <button type="button" aria-label="Previous projects" aria-controls="project-gallery" onClick={() => slide(-1)} disabled={!edges.previous}><span aria-hidden="true">←</span></button>
           <button type="button" aria-label="Next projects" aria-controls="project-gallery" onClick={() => slide(1)} disabled={!edges.next}><span aria-hidden="true">→</span></button>

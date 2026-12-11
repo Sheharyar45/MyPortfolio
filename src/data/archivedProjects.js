@@ -1,5 +1,18 @@
 export const archivedProjects = [
   {
+    title: 'OneTrackpad — One Trackpad for Two Macs',
+    techs: ['Swift', 'Core Graphics', 'Network.framework', 'TLS', 'Bonjour', 'CryptoKit', 'AppKit'],
+    description:
+      'Open-source macOS menu bar app that shares one trackpad and keyboard between two Macs, even on different Apple Accounts.',
+    bullets: [
+      'Captures trackpad and keyboard input with a Core Graphics event tap and replays it on the second Mac when the pointer crosses the screen edge.',
+      'Finds the other Mac with Bonjour and encrypts all input with TLS, using a key derived from a pairing code with CryptoKit.',
+      'Returns control and releases held keys if the connection drops, with tests that run over real encrypted connections.',
+      'Built in Swift with no third-party dependencies, as one app for Apple Silicon and Intel.',
+    ],
+    link: 'https://github.com/Sheharyar45/OneTrackpad',
+  },
+  {
     title: 'DocRAG — AI Note-Taking Platform',
     techs: ['AWS Bedrock', 'Claude', 'FastAPI', 'React', 'Supabase', 'LangChain', 'Pinecone', 'Docker'],
     description:
