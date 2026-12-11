@@ -11,6 +11,7 @@ export const archivedProjects = [
       'Built in Swift with no third-party dependencies, as one app for Apple Silicon and Intel.',
     ],
     link: 'https://github.com/Sheharyar45/OneTrackpad',
+    video: '/onetrackpad-demo.mp4',
   },
   {
     title: 'DocRAG — AI Note-Taking Platform',
