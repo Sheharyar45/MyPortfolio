@@ -1,14 +1,15 @@
 export const archivedProjects = [
   {
-    title: 'OneTrackpad — One Trackpad for Two Macs',
-    techs: ['Swift', 'Core Graphics', 'Network.framework', 'TLS', 'Bonjour', 'CryptoKit', 'AppKit'],
+    title: 'OneTrackpad — Low-Latency Input Sharing for Macs',
+    techs: ['Rust', 'Swift', 'UDP', 'Noise Protocol', 'Core Graphics', 'Network.framework', 'Bonjour'],
     description:
-      'Open-source macOS menu bar app that shares one trackpad and keyboard between two Macs, even on different Apple Accounts.',
+      'Open-source macOS app that shares one trackpad and keyboard between two Macs, over a custom encrypted UDP transport in Rust.',
     bullets: [
-      'Captures trackpad and keyboard input with a Core Graphics event tap and replays it on the second Mac when the pointer crosses the screen edge.',
-      'Finds the other Mac with Bonjour and encrypts all input with TLS, using a key derived from a pairing code with CryptoKit.',
-      'Returns control and releases held keys if the connection drops, with tests that run over real encrypted connections.',
-      'Built in Swift with no third-party dependencies, as one app for Apple Silicon and Intel.',
+      'Designed a UDP protocol where every packet carries all unconfirmed state, so a lost packet never holds up the next one.',
+      'Cut worst-case pointer lag from 253 ms to 21 ms at 2% emulated packet loss, and removed the 50 ms+ freezes seen with the earlier TCP version.',
+      'Encrypts every session with fresh keys using the Noise protocol, and rejects replayed packets.',
+      'Wrote the transport as a Rust state machine with no I/O, tested on a simulated network that drops, delays, reorders and corrupts packets.',
+      'Captures and replays trackpad and keyboard input with Core Graphics event taps in a Swift menu bar app.',
     ],
     link: 'https://github.com/Sheharyar45/OneTrackpad',
     video: '/onetrackpad-demo.mp4',
